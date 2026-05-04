@@ -1,0 +1,6 @@
+{
+  "name": "Amirhub Image Resizer",
+  "description": "Increase JPG file size up to 10MB without changing dimensions or quality. Supports batch processing and ZIP downloads.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
